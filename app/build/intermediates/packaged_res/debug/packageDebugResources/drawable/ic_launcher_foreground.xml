@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 视障助手的图标设计：一只简约的眼睛（代表视觉辅助）和声波（代表语音播报） -->
+    
+    <!-- 眼睛外部轮廓 -->
+    <path
+        android:pathData="M54,34 C36,34 20,48 14,54 C20,60 36,74 54,74 C72,74 88,60 94,54 C88,48 72,34 54,34 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+        
+    <!-- 眼睛瞳孔 (内部发光的圆) -->
+    <path
+        android:pathData="M54,44 A10,10 0 1,0 54,64 A10,10 0 1,0 54,44 Z"
+        android:fillColor="#FFFFFF"/>
+        
+    <!-- 右上角象征智能 AI 的闪耀小星星 -->
+    <path
+        android:pathData="M80,25 L83,32 L90,35 L83,38 L80,45 L77,38 L70,35 L77,32 Z"
+        android:fillColor="#00E676"/>
+</vector>

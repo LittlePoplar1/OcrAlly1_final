@@ -1,0 +1,7 @@
+com.example.ocrally1.test.app-annotation-experimental-1.4.0-0 C:\Users\daren\.gradle\caches\8.13\transforms\4a337282dd4c928a26854046f5a29569\transformed\annotation-experimental-1.4.0\res
+com.example.ocrally1.test.app-core-1.5.0-1 C:\Users\daren\.gradle\caches\8.13\transforms\fe6543e580f5533039463f7bd851f4e3\transformed\core-1.5.0\res
+com.example.ocrally1.test.app-androidTest-2 D:\AndroidTools\AndroidProject\OcrAlly1\app\build\generated\res\resValues\androidTest\debug
+com.example.ocrally1.test.app-updated_navigation_xml-3 D:\AndroidTools\AndroidProject\OcrAlly1\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.ocrally1.test.app-mergeDebugAndroidTestResources-4 D:\AndroidTools\AndroidProject\OcrAlly1\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.ocrally1.test.app-mergeDebugAndroidTestResources-5 D:\AndroidTools\AndroidProject\OcrAlly1\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.ocrally1.test.app-debugAndroidTest-6 D:\AndroidTools\AndroidProject\OcrAlly1\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_floating_menu"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tv_menu_ocr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="文字识别"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:gravity="center"
+        android:background="?android:attr/selectableItemBackground"
+        android:contentDescription="文字识别，双击执行" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#33FFFFFF" />
+
+    <TextView
+        android:id="@+id/tv_menu_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="画面描述"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:gravity="center"
+        android:background="?android:attr/selectableItemBackground"
+        android:contentDescription="画面描述，双击执行" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#33FFFFFF" />
+
+    <TextView
+        android:id="@+id/tv_menu_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="页面总结"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:gravity="center"
+        android:background="?android:attr/selectableItemBackground"
+        android:contentDescription="页面总结，双击执行" />
+
+</LinearLayout>

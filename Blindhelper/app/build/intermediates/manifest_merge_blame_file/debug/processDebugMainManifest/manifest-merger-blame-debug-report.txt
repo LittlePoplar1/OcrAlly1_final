@@ -1,0 +1,169 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.blindhelper"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:6:5-79
+12-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+13-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:7:5-78
+13-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:7:22-75
+14
+15    <permission
+15-->[androidx.core:core:1.10.1] C:\Users\daren\.gradle\caches\8.13\transforms\aff780fccf4c919c170b68610e29674a\transformed\core-1.10.1\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.blindhelper.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.10.1] C:\Users\daren\.gradle\caches\8.13\transforms\aff780fccf4c919c170b68610e29674a\transformed\core-1.10.1\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.10.1] C:\Users\daren\.gradle\caches\8.13\transforms\aff780fccf4c919c170b68610e29674a\transformed\core-1.10.1\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.blindhelper.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.10.1] C:\Users\daren\.gradle\caches\8.13\transforms\aff780fccf4c919c170b68610e29674a\transformed\core-1.10.1\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.10.1] C:\Users\daren\.gradle\caches\8.13\transforms\aff780fccf4c919c170b68610e29674a\transformed\core-1.10.1\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:9:5-44:19
+22        android:allowBackup="true"
+22-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.10.1] C:\Users\daren\.gradle\caches\8.13\transforms\aff780fccf4c919c170b68610e29674a\transformed\core-1.10.1\AndroidManifest.xml:28:18-86
+24        android:dataExtractionRules="@xml/data_extraction_rules"
+24-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:11:9-65
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:fullBackupContent="@xml/backup_rules"
+27-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:12:9-54
+28        android:icon="@mipmap/ic_launcher"
+28-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:13:9-43
+29        android:label="@string/app_name"
+29-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:14:9-41
+30        android:networkSecurityConfig="@xml/network_security_config"
+30-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:18:9-69
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:15:9-54
+32        android:supportsRtl="true"
+32-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:16:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.BlindHelper" >
+34-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:17:9-49
+35        <activity
+35-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:21:9-29:20
+36            android:name="com.example.blindhelper.MainActivity"
+36-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:22:13-41
+37            android:exported="true"
+37-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:23:13-36
+38            android:theme="@style/Theme.BlindHelper" >
+38-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:24:13-53
+39            <intent-filter>
+39-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:25:13-28:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:26:17-69
+40-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:26:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:27:17-77
+42-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:27:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <service
+46-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:31:9-42:19
+47            android:name="com.example.blindhelper.InsightAccessibilityService"
+47-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:32:13-56
+48            android:exported="true"
+48-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:35:13-36
+49            android:label="@string/app_name"
+49-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:34:13-45
+50            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+50-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:33:13-79
+51            <intent-filter>
+51-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:36:13-38:29
+52                <action android:name="android.accessibilityservice.AccessibilityService" />
+52-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:37:17-92
+52-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:37:25-89
+53            </intent-filter>
+54
+55            <meta-data
+55-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:39:13-41:72
+56                android:name="android.accessibilityservice"
+56-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:40:17-60
+57                android:resource="@xml/accessibility_service_config" />
+57-->D:\AndroidTools\AndroidProject\Blindhelper\app\src\main\AndroidManifest.xml:41:17-69
+58        </service>
+59
+60        <provider
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+61            android:name="androidx.startup.InitializationProvider"
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+62            android:authorities="com.example.blindhelper.androidx-startup"
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+63            android:exported="false" >
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+64            <meta-data
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+66                android:value="androidx.startup" />
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\daren\.gradle\caches\8.13\transforms\293b933d9b0255632353ea5c12462c65\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\daren\.gradle\caches\8.13\transforms\e7fa21c359d5c1524964a1225d9813f9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+68-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\daren\.gradle\caches\8.13\transforms\e7fa21c359d5c1524964a1225d9813f9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+69                android:value="androidx.startup" />
+69-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\daren\.gradle\caches\8.13\transforms\e7fa21c359d5c1524964a1225d9813f9\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+72                android:value="androidx.startup" />
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+73        </provider>
+74
+75        <receiver
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+76            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+77            android:directBootAware="false"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+78            android:enabled="true"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+79            android:exported="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+80            android:permission="android.permission.DUMP" >
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+82                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+85                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+88                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+91                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\daren\.gradle\caches\8.13\transforms\385a89e39c19e72d8af323c4ce55eaf1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+92            </intent-filter>
+93        </receiver>
+94    </application>
+95
+96</manifest>

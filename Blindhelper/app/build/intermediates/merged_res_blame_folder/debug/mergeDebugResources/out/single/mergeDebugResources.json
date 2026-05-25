@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\drawable_bg_floating_ball.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\drawable\\bg_floating_ball.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\layout_layout_floating_ball.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\layout\\layout_floating_ball.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\drawable_bg_floating_ball_material.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\drawable\\bg_floating_ball_material.xml"
+    },
+    {
+        "merged": "com.example.blindhelper.app-debug-31:/drawable_bg_floating_menu.xml.flat",
+        "source": "com.example.blindhelper.app-main-33:/drawable/bg_floating_menu.xml"
+    },
+    {
+        "merged": "com.example.blindhelper.app-debug-31:/layout_layout_floating_menu.xml.flat",
+        "source": "com.example.blindhelper.app-main-33:/layout/layout_floating_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\drawable_ic_visibility_24dp.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\drawable\\ic_visibility_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\drawable_bg_floating_shadow.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\drawable\\bg_floating_shadow.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-debug-31:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\daren\\.gradle\\daemon\\8.13\\com.example.blindhelper.app-main-33:\\drawable\\ic_launcher_foreground.xml"
+    }
+]

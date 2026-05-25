@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_bg_floating_shadow.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\bg_floating_shadow.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\layout_layout_floating_menu.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\layout\\layout_floating_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_bg_floating_menu.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\bg_floating_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_ic_visibility_24dp.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\ic_visibility_24dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.ocrally1.app-debug-35:/layout_overlay_controls.xml.flat",
+        "source": "com.example.ocrally1.app-main-37:/layout/overlay_controls.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_bg_floating_ball_material.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\bg_floating_ball_material.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\layout_overlay_controls.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\layout\\overlay_controls.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\layout_layout_floating_ball.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\layout\\layout_floating_ball.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_bg_floating_ball.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\bg_floating_ball.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\layout_activity_ocr.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\layout\\activity_ocr.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-debug-35:\\drawable_ic_notification_icon.xml.flat",
+        "source": "C:\\Users\\Zhang Tianming\\.gradle\\daemon\\8.13\\com.example.ocrally1.app-main-37:\\drawable\\ic_notification_icon.xml"
+    }
+]
