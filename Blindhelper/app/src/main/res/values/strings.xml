@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">洞见 (Insight)</string>
+    <string name="accessibility_service_description">洞见是一款智能无障碍辅助服务。它能为您识别屏幕上的无标签图片，提取验证码，并提供便捷的手势操作。</string>
+    <string name="service_enabled">服务已开启</string>
+    <string name="service_disabled">服务未开启</string>
+    <string name="enable_service">开启无障碍服务</string>
+    <string name="permission_rationale">请在无障碍设置中开启“洞见”，以体验完整功能。</string>
+</resources>

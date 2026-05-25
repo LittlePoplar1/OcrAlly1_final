@@ -1,0 +1,43 @@
+<resources>
+    <!-- Existing strings -->
+    <string name="app_name">视障助手</string>
+    <string name="main_welcome">欢迎使用视障助手</string>
+    <string name="main_description">本助手可以帮助视障用户通过智能语音朗读和屏幕分析来便捷操作手机。请在下方开启核心服务。</string>
+    <string name="btn_open_accessibility_settings">开启无障碍服务</string>
+    <string name="service_status_disabled">服务未开启</string>
+    <string name="service_status_enabled">服务已开启</string>
+    <string name="accessibility_service_label">视障助手核心服务</string>
+    <string name="accessibility_service_description">视障助手核心服务：为您提供屏幕内容智能解析、AI页面总结及无障碍语音导航功能。</string>
+    <string name="screen_analysis_complete">屏幕分析完成，共找到 %d 条信息。</string>
+    <string name="navigation_template">第 %1$d 条，共 %2$d 条：%3$s</string>
+    <string name="is_last_item">已经是最后一条了</string>
+    <string name="is_first_item">已经是第一条了</string>
+    <string name="no_content_found">此页面没有可读内容。</string>
+    <string name="notification_title_running">视障助手运行中</string>
+    <string name="notification_text_running">服务正在后台运行，点击可返回主界面</string>
+    <string name="service_channel_name">视障助手服务通知</string>
+    <string name="clicked">已点击</string>
+    <string name="clicked_parent">已点击父元素</string>
+    <string name="cannot_click">无法点击</string>
+    <string name="overlay_control">悬浮窗控制</string>
+    <string name="stop_speaking">停止播报</string>
+    <!-- New strings for MainActivity -->
+    <string name="btn_go_to_ocr">截图OCR识别</string>
+    <!-- 【关键补充】New strings for OCR Activity -->
+    <string name="select_image">选择图片</string>
+    <string name="start_ocr">开始识别</string>
+    <string name="read_text">朗读内容</string>
+    <string name="ocr_result_hint">识别结果将显示在这里…</string>
+    <string name="ocr_ready">准备就绪，开始识别图片…</string>
+    <string name="ocr_no_text_found">未能识别到任何文字。</string>
+    <string name="ocr_failed">识别失败</string>
+    <string name="ocr_read_failed">没有可朗读的内容或TTS未就绪。</string>
+    <!-- 新增：从Blindhelper合并的功能字符串 -->
+    <string name="floating_ball_description">悬浮球，双击识别文字，长按显示菜单</string>
+    <string name="menu_ocr_description">文字识别，点击执行</string>
+    <string name="menu_desc_description">画面描述，点击执行</string>
+    <string name="menu_summary_description">页面总结，点击执行</string>
+    <string name="menu_ocr_summary_description">识别并总结，点击执行</string>
+    <string name="service_ready">视障助手服务已就绪，请使用屏幕上的悬浮球进行操作</string>
+    <string name="service_started">视障助手服务已开启，请使用屏幕上的悬浮球进行操作</string>
+</resources>

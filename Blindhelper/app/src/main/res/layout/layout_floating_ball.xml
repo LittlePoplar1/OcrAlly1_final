@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="72dp"
+    android:layout_height="72dp">
+
+    <!-- 阴影层 -->
+    <View
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_floating_shadow" />
+
+    <!-- 主体按钮 -->
+    <FrameLayout
+        android:id="@+id/fl_floating_content"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_floating_ball_material">
+
+        <ImageView
+            android:id="@+id/iv_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_visibility_24dp"
+            android:tint="#FFFFFF"
+            android:contentDescription="悬浮球，双击识别文字，长按描述屏幕" />
+            
+        <ProgressBar
+            android:id="@+id/pb_loading"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:indeterminateTint="#FFFFFF"
+            android:visibility="gone" />
+            
+    </FrameLayout>
+        
+</FrameLayout>
